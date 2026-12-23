@@ -1,0 +1,244 @@
+{
+  "manuscript": "Manuscript_draft_v0.2.md",
+  "generated_by": "make_figures.py",
+  "Figure1": {
+    "sources": [
+      "阶段2-Eurostat年龄梯度/results.json",
+      "阶段2-Eurostat年龄梯度/age_gradient_panel.csv"
+    ],
+    "values": {
+      "potential_cells_per_severity": 527,
+      "missing_cells": 12,
+      "published_country_years_per_severity": 515,
+      "year_2020_country_years": 30,
+      "non_fatal_zero_rate": 2,
+      "non_fatal_valid_pairs": 513,
+      "non_fatal_paired": 483,
+      "non_fatal_countries": 31,
+      "fatal_before_threshold_per_period": 31,
+      "fatal_included": {
+        "2008–2012": 24,
+        "2013–2017": 21,
+        "2018–2024": 19
+      },
+      "fatal_excluded": {
+        "2008–2012": 7,
+        "2013–2017": 10,
+        "2018–2024": 12
+      },
+      "dge4_pooled_median": 1.5433,
+      "dge4_pooled_q1": 1.1595,
+      "dge4_pooled_q3": 1.8509,
+      "dge4_pooled_share_gt1": 0.8592,
+      "fat_medians": [
+        0.539,
+        0.453,
+        0.48
+      ],
+      "fat_share_gt1": [
+        0.083,
+        0.0,
+        0.053
+      ]
+    }
+  },
+  "Figure2": {
+    "sources": [
+      "阶段2-Eurostat年龄梯度/results.json"
+    ],
+    "values": {
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "median": [
+        1.3591,
+        1.3713,
+        1.4439,
+        1.4543,
+        1.5221,
+        1.5293,
+        1.4997,
+        1.4089,
+        1.473,
+        1.5506,
+        1.5748,
+        1.5392,
+        1.7192,
+        1.8529,
+        1.7818,
+        1.7579,
+        1.7177
+      ],
+      "q1": [
+        1.0971,
+        1.2337,
+        1.1726,
+        1.1863,
+        1.3034,
+        1.1319,
+        1.0702,
+        1.0532,
+        1.1782,
+        1.1048,
+        1.1512,
+        1.1125,
+        1.2226,
+        1.3503,
+        1.332,
+        1.1618,
+        1.1581
+      ],
+      "q3": [
+        1.724,
+        1.7366,
+        1.6648,
+        1.6932,
+        1.7088,
+        1.7377,
+        1.8614,
+        1.8362,
+        1.795,
+        1.7505,
+        1.7726,
+        1.7889,
+        1.9247,
+        2.206,
+        1.994,
+        2.0679,
+        2.2216
+      ],
+      "share_gt1": [
+        0.8571,
+        0.8276,
+        0.8,
+        0.871,
+        0.871,
+        0.871,
+        0.7742,
+        0.9032,
+        0.871,
+        0.871,
+        0.8387,
+        0.8667,
+        0.9,
+        0.8621,
+        0.9333,
+        0.9,
+        0.8276
+      ],
+      "n": [
+        28,
+        29,
+        30,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        30,
+        30,
+        29,
+        30,
+        30,
+        29
+      ],
+      "pooled_n": 483,
+      "pooled_median": 1.5433,
+      "pooled_q1": 1.1595,
+      "pooled_q3": 1.8509,
+      "pooled_share_gt1": 0.8592,
+      "pooled_min": 0.2873,
+      "pooled_max": 4.9904
+    }
+  },
+  "Figure3": {
+    "sources": [
+      "阶段2-Eurostat年龄梯度/results.json",
+      "阶段2-Eurostat年龄梯度/age_gradient_panel.csv"
+    ],
+    "values": {
+      "2008–2012": {
+        "n": 24,
+        "excluded": 7,
+        "median": 0.5387,
+        "q1": 0.4464,
+        "q3": 0.7149,
+        "share_gt1": 0.0833,
+        "min": 0.2407,
+        "max": 1.4847
+      },
+      "2013–2017": {
+        "n": 21,
+        "excluded": 10,
+        "median": 0.4534,
+        "q1": 0.399,
+        "q3": 0.6377,
+        "share_gt1": 0.0,
+        "min": 0.2196,
+        "max": 0.808
+      },
+      "2018–2024": {
+        "n": 19,
+        "excluded": 12,
+        "median": 0.4795,
+        "q1": 0.4275,
+        "q3": 0.5629,
+        "share_gt1": 0.0526,
+        "min": 0.1464,
+        "max": 1.7548
+      }
+    },
+    "note": "Country ratios recomputed from age_gradient_panel.csv with the stage-2 fat_period rule and asserted to match results.json at 4 decimals."
+  },
+  "Figure4": {
+    "sources": [
+      "阶段2-Eurostat年龄梯度/results.json",
+      "阶段2-Eurostat年龄梯度/age_gradient_panel.csv"
+    ],
+    "values": {
+      "age_groups": [
+        "18–24",
+        "25–34",
+        "35–44",
+        "45–54",
+        "55–64"
+      ],
+      "2008": [
+        2939.14,
+        2119.3,
+        1795.1,
+        1852.78,
+        1890.17
+      ],
+      "2024": [
+        1516.41,
+        1078.05,
+        944.12,
+        814.17,
+        754.59
+      ],
+      "n_countries_2008": 28,
+      "n_countries_2024": 30
+    },
+    "note": "Medians computed from age_gradient_panel.csv D_GE4 RT_SINC rates and asserted against dge4_median_rate_by_age in results.json."
+  }
+}
