@@ -1,0 +1,502 @@
+{
+  "seed": 20261223,
+  "B": 2000,
+  "p0_1_reconciliation": {
+    "panel_rows_total": 1030,
+    "dge4_published_rows": 515,
+    "dge4_valid_pairs": 513,
+    "dge4_invalid_pairs": 2,
+    "dge4_invalid_country_years": [
+      {
+        "geo": "IS",
+        "year": 2021,
+        "rate_18_24": 0.0,
+        "rate_55_64": 0.0
+      },
+      {
+        "geo": "IS",
+        "year": 2024,
+        "rate_18_24": 0.0,
+        "rate_55_64": 0.0
+      }
+    ],
+    "dge4_pairs_excl_2020": 483,
+    "dge4_pairs_incl_2020": 513,
+    "dge4_2020_rows": 30,
+    "dge4_2020_valid_pairs": 30,
+    "check_515_minus_2_equals_513": true,
+    "check_513_minus_30_equals_483": true,
+    "fat_published_rows": 515,
+    "fat_valid_pairs": 492,
+    "fat_valid_pairs_excl_2020": 462,
+    "fat_note": "FAT 另有 23 个国年两年龄组率为 0/0（小国零计数），不参与单年率比；分期合并用期内均值与计数门槛，不受此影响。"
+  },
+  "p0_2_bootstrap_ci": {
+    "dge4_pooled_excl2020": {
+      "n": 483,
+      "median": 1.5433,
+      "q1": 1.1595,
+      "q3": 1.8509,
+      "share_gt1": 0.8592,
+      "min": 0.2873,
+      "max": 4.9904,
+      "median_ci_low": 1.3433,
+      "median_ci_high": 1.6891,
+      "share_gt1_ci_low": 0.7733,
+      "share_gt1_ci_high": 0.9339,
+      "n_countries": 31,
+      "B": 2000,
+      "seed": 20261223
+    },
+    "dge4_pooled_incl2020": {
+      "n": 513,
+      "median": 1.5522,
+      "q1": 1.1623,
+      "q3": 1.8567,
+      "share_gt1": 0.8616,
+      "min": 0.2873,
+      "max": 4.9904,
+      "median_ci_low": 1.3434,
+      "median_ci_high": 1.7031,
+      "share_gt1_ci_low": 0.7778,
+      "share_gt1_ci_high": 0.9346,
+      "n_countries": 31,
+      "B": 2000,
+      "seed": 20261223
+    },
+    "dge4_pooled_excl2020_excl_b": {
+      "n": 470,
+      "median": 1.5514,
+      "q1": 1.1612,
+      "q3": 1.8549,
+      "share_gt1": 0.8617,
+      "min": 0.2873,
+      "max": 4.9904,
+      "median_ci_low": 1.346,
+      "median_ci_high": 1.7011,
+      "share_gt1_ci_low": 0.7778,
+      "share_gt1_ci_high": 0.9361,
+      "n_countries": 31,
+      "B": 2000,
+      "seed": 20261223
+    },
+    "dge4_2008": {
+      "n": 28,
+      "median": 1.3591,
+      "q1": 1.0971,
+      "q3": 1.724,
+      "share_gt1": 0.8571,
+      "min": 0.5091,
+      "max": 2.4992,
+      "median_ci_low": 1.1944,
+      "median_ci_high": 1.671,
+      "share_gt1_ci_low": 0.7143,
+      "share_gt1_ci_high": 0.9643,
+      "n_countries": 28,
+      "B": 2000,
+      "seed": 20261223
+    },
+    "dge4_2024": {
+      "n": 29,
+      "median": 1.7177,
+      "q1": 1.1581,
+      "q3": 2.2216,
+      "share_gt1": 0.8276,
+      "min": 0.5359,
+      "max": 3.8936,
+      "median_ci_low": 1.23,
+      "median_ci_high": 1.9655,
+      "share_gt1_ci_low": 0.6897,
+      "share_gt1_ci_high": 0.9655,
+      "n_countries": 29,
+      "B": 2000,
+      "seed": 20261223
+    },
+    "dge4_wide_excl2020": {
+      "n": 428,
+      "median": 1.6112,
+      "q1": 1.1848,
+      "q3": 1.9492,
+      "share_gt1": 0.8505,
+      "min": 0.2889,
+      "max": 5.1275,
+      "median_ci_low": 1.3947,
+      "median_ci_high": 1.7758,
+      "share_gt1_ci_low": 0.7571,
+      "share_gt1_ci_high": 0.933,
+      "n_countries": 31,
+      "B": 2000,
+      "seed": 20261223
+    },
+    "fat_periods_main_drop2020": {
+      "2008-2012": {
+        "n": 24,
+        "median": 0.5387,
+        "q1": 0.4464,
+        "q3": 0.7149,
+        "share_gt1": 0.0833,
+        "min": 0.2407,
+        "max": 1.4847,
+        "median_ci_low": 0.4632,
+        "median_ci_high": 0.6646,
+        "share_gt1_ci_low": 0.0,
+        "share_gt1_ci_high": 0.2083,
+        "n_countries": 24,
+        "B": 2000,
+        "seed": 20261223,
+        "n_excluded": 7
+      },
+      "2013-2017": {
+        "n": 21,
+        "median": 0.4534,
+        "q1": 0.399,
+        "q3": 0.6377,
+        "share_gt1": 0.0,
+        "min": 0.2196,
+        "max": 0.808,
+        "median_ci_low": 0.4168,
+        "median_ci_high": 0.6321,
+        "share_gt1_ci_low": 0.0,
+        "share_gt1_ci_high": 0.0,
+        "n_countries": 21,
+        "B": 2000,
+        "seed": 20261223,
+        "n_excluded": 10
+      },
+      "2018-2024": {
+        "n": 19,
+        "median": 0.4795,
+        "q1": 0.4275,
+        "q3": 0.5629,
+        "share_gt1": 0.0526,
+        "min": 0.1464,
+        "max": 1.7548,
+        "median_ci_low": 0.4318,
+        "median_ci_high": 0.556,
+        "share_gt1_ci_low": 0.0,
+        "share_gt1_ci_high": 0.1579,
+        "n_countries": 19,
+        "B": 2000,
+        "seed": 20261223,
+        "n_excluded": 12
+      }
+    }
+  },
+  "p0_3_common_country_fat": {
+    "common_countries": [
+      "AT",
+      "BE",
+      "CH",
+      "CZ",
+      "DE",
+      "DK",
+      "ES",
+      "FR",
+      "HU",
+      "IT",
+      "LT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "UK"
+    ],
+    "n_common": 18,
+    "periods": {
+      "2008-2012": {
+        "n": 18,
+        "median": 0.5,
+        "q1": 0.4278,
+        "q3": 0.702,
+        "share_gt1": 0.0,
+        "min": 0.2407,
+        "max": 0.8668,
+        "median_ci_low": 0.4363,
+        "median_ci_high": 0.6895,
+        "share_gt1_ci_low": 0.0,
+        "share_gt1_ci_high": 0.0,
+        "n_countries": 18,
+        "B": 2000,
+        "seed": 20261223,
+        "n_included_in_period": 24,
+        "n_common_included": 18
+      },
+      "2013-2017": {
+        "n": 18,
+        "median": 0.4424,
+        "q1": 0.3875,
+        "q3": 0.6235,
+        "share_gt1": 0.0,
+        "min": 0.2196,
+        "max": 0.808,
+        "median_ci_low": 0.399,
+        "median_ci_high": 0.5976,
+        "share_gt1_ci_low": 0.0,
+        "share_gt1_ci_high": 0.0,
+        "n_countries": 18,
+        "B": 2000,
+        "seed": 20261223,
+        "n_included_in_period": 21,
+        "n_common_included": 18
+      },
+      "2018-2024": {
+        "n": 18,
+        "median": 0.477,
+        "q1": 0.4254,
+        "q3": 0.5647,
+        "share_gt1": 0.0556,
+        "min": 0.1464,
+        "max": 1.7548,
+        "median_ci_low": 0.4275,
+        "median_ci_high": 0.5596,
+        "share_gt1_ci_low": 0.0,
+        "share_gt1_ci_high": 0.1667,
+        "n_countries": 18,
+        "B": 2000,
+        "seed": 20261223,
+        "n_included_in_period": 19,
+        "n_common_included": 18
+      }
+    },
+    "country_ratio_by_period": {
+      "2008-2012": {
+        "AT": 0.425,
+        "BE": 0.7144,
+        "CH": 0.6646,
+        "CZ": 0.731,
+        "DE": 0.469,
+        "DK": 0.3564,
+        "ES": 0.4952,
+        "FR": 0.2407,
+        "HU": 0.3735,
+        "IT": 0.7165,
+        "LT": 0.6077,
+        "NL": 0.8668,
+        "NO": 0.4363,
+        "PL": 0.4767,
+        "PT": 0.5047,
+        "RO": 0.7762,
+        "SE": 0.6504,
+        "UK": 0.414
+      },
+      "2013-2017": {
+        "AT": 0.4451,
+        "BE": 0.6321,
+        "CH": 0.5976,
+        "CZ": 0.808,
+        "DE": 0.4396,
+        "DK": 0.5216,
+        "ES": 0.4168,
+        "FR": 0.2196,
+        "HU": 0.3825,
+        "IT": 0.697,
+        "LT": 0.3836,
+        "NL": 0.3685,
+        "NO": 0.4384,
+        "PL": 0.2853,
+        "PT": 0.4922,
+        "RO": 0.6377,
+        "SE": 0.399,
+        "UK": 0.7744
+      },
+      "2018-2024": {
+        "AT": 0.4232,
+        "BE": 1.7548,
+        "CH": 0.5085,
+        "CZ": 0.4534,
+        "DE": 0.5496,
+        "DK": 0.5734,
+        "ES": 0.5715,
+        "FR": 0.1464,
+        "HU": 0.4333,
+        "IT": 0.5458,
+        "LT": 0.5697,
+        "NL": 0.3417,
+        "NO": 0.4318,
+        "PL": 0.2462,
+        "PT": 0.6627,
+        "RO": 0.4795,
+        "SE": 0.4746,
+        "UK": 0.4203
+      }
+    },
+    "n_all_three_periods_lt1": 17,
+    "countries_all_lt1": [
+      "AT",
+      "CH",
+      "CZ",
+      "DE",
+      "DK",
+      "ES",
+      "FR",
+      "HU",
+      "IT",
+      "LT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "UK"
+    ],
+    "within_country_change_last_minus_first": {
+      "n": 18,
+      "median": -0.0213,
+      "q1": -0.1745,
+      "q3": 0.0722,
+      "share_gt1": 0.0556,
+      "min": -0.5251,
+      "max": 1.0404
+    }
+  },
+  "p1_4_wide_fat_coverage": {
+    "2008-2012": {
+      "years_with_wide_data": [
+        {
+          "year": 2008,
+          "n_countries": 1
+        },
+        {
+          "year": 2009,
+          "n_countries": 1
+        },
+        {
+          "year": 2010,
+          "n_countries": 30
+        },
+        {
+          "year": 2011,
+          "n_countries": 31
+        },
+        {
+          "year": 2012,
+          "n_countries": 31
+        }
+      ],
+      "years_with_ge20_countries": [
+        2010,
+        2011,
+        2012
+      ]
+    },
+    "2013-2017": {
+      "years_with_wide_data": [
+        {
+          "year": 2013,
+          "n_countries": 31
+        },
+        {
+          "year": 2014,
+          "n_countries": 31
+        },
+        {
+          "year": 2015,
+          "n_countries": 31
+        },
+        {
+          "year": 2016,
+          "n_countries": 31
+        },
+        {
+          "year": 2017,
+          "n_countries": 31
+        }
+      ],
+      "years_with_ge20_countries": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ]
+    },
+    "2018-2024": {
+      "years_with_wide_data": [
+        {
+          "year": 2018,
+          "n_countries": 31
+        },
+        {
+          "year": 2019,
+          "n_countries": 30
+        },
+        {
+          "year": 2021,
+          "n_countries": 30
+        },
+        {
+          "year": 2022,
+          "n_countries": 30
+        },
+        {
+          "year": 2023,
+          "n_countries": 30
+        },
+        {
+          "year": 2024,
+          "n_countries": 30
+        }
+      ],
+      "years_with_ge20_countries": [
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    }
+  },
+  "p1_5_excl_all_b_years": {
+    "dge4_excl_all_b_years": {
+      "n": 470,
+      "median": 1.5514,
+      "q1": 1.1612,
+      "q3": 1.8549,
+      "share_gt1": 0.8617,
+      "min": 0.2873,
+      "max": 4.9904,
+      "median_ci_low": 1.346,
+      "median_ci_high": 1.7011,
+      "share_gt1_ci_low": 0.7778,
+      "share_gt1_ci_high": 0.9361,
+      "n_countries": 31,
+      "B": 2000,
+      "seed": 20261223
+    },
+    "fat_periods_excl_all_b_years": {
+      "2008-2012": {
+        "n": 24,
+        "median": 0.5387,
+        "q1": 0.4464,
+        "q3": 0.7149,
+        "share_gt1": 0.0833,
+        "min": 0.2407,
+        "max": 1.4847
+      },
+      "2013-2017": {
+        "n": 21,
+        "median": 0.4922,
+        "q1": 0.4106,
+        "q3": 0.697,
+        "share_gt1": 0.0,
+        "min": 0.228,
+        "max": 0.808
+      },
+      "2018-2024": {
+        "n": 19,
+        "median": 0.4795,
+        "q1": 0.4283,
+        "q3": 0.5629,
+        "share_gt1": 0.0526,
+        "min": 0.1291,
+        "max": 1.7548
+      }
+    }
+  },
+  "table_s1_rows": 93,
+  "table_s2_rows": 483
+}
